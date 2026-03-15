@@ -1,0 +1,47 @@
+# --- Python ---
+# 字节编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 分发/打包
+build/
+dist/
+*.egg-info/
+*.egg
+
+# 虚拟环境
+.env
+.venv
+venv/
+ENV/
+env/
+question/
+
+# 依赖管理
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- 项目特定 ---
+# 自动生成的 Word 文件不应提交
+backend/output/
+
+# 临时文件
+*.tmp
+*.log
